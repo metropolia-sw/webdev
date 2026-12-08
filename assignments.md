@@ -347,12 +347,12 @@ You can choose which assignments you want to do based on your skill level. Just 
    - Now add a form where you can enter a search term like in assignments 1-3
    - Send the search term to `https://api.chucknorris.io/jokes/search?query=${value_from_input}` using `fetch()`
    - Print each joke in this format:
-   ```html
+```html
    <article>
      <p>Joke here</p>
      <p></p>
    </article>
-   ```
+```
 7. Advanced **extra task**. Routing with [digitransit](https://digitransit.fi/en/developers/apis/1-routing-api/) (**16p**)
    - **Not for the faint-hearted**. Don't do this if it interferes with the project. It's not worth it.
    - Create an app that shows the route from user defined address to school (Karaportti 2).
